@@ -17,7 +17,7 @@ https://drive.google.com/file/d/1IZvAwNLN22yvfmv1Urc-X2gXyi8s9Ptq/view
 Open your browser and search for **`download mssql`**.  
 Click the official Microsoft result **“SQL Server Downloads”**.
 
-![Step 1 – Google search for download mssql](../Images/s1.png)
+![Step 1](../Images/s1.png)
 
 ---
 
