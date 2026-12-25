@@ -17,21 +17,21 @@ This guide shows **exactly 20 steps** to install **SQL Server Express**, **SQL S
 Open your browser and search for **`download mssql`**.  
 Click the official Microsoft result **“SQL Server Downloads”**.
 
-![Step 1 – Google search for download mssql](images/s1.png)
+![Step 1 – Google search for download mssql](../Images/s1.png)
 
 ---
 
 ### 2️⃣ Open SQL Server Downloads page
 You are now on the official **SQL Server Downloads** page on microsoft.com.
 
-![Step 2 – SQL Server downloads page](images/s2.png)
+![Step 2 – SQL Server downloads page](../Images/s2.png)
 
 ---
 
 ### 3️⃣ Choose SQL Server Express
 On the **Top downloads** section, find **SQL Server 2025 Express** (or latest Express version) and click **Download now**.
 
-![Step 3 – Select SQL Server 2025 Express Download now](images/s2.png)
+![Step 3 – Select SQL Server 2025 Express Download now](../Images/s2.png)
 
 ---
 
@@ -39,14 +39,14 @@ On the **Top downloads** section, find **SQL Server 2025 Express** (or latest Ex
 After the download finishes, run the **SQL Server Express** installer.  
 In the **SQL Server 2022 Express Edition** window, choose **Basic** installation.
 
-![Step 4 – SQL Server 2022 Express Edition Basic install](images/s5.png)
+![Step 4 – SQL Server 2022 Express Edition Basic install](../Images/s5.png)
 
 ---
 
 ### 5️⃣ Accept license terms
 Read the **Microsoft SQL Server License Terms** and click **Accept**.
 
-![Step 5 – Accept SQL Server license terms](images/s6.png)
+![Step 5 – Accept SQL Server license terms](../Images/s6.png)
 
 ---
 
@@ -56,7 +56,7 @@ When it finishes, close the installer.
 
 *(No extra configuration is required for this basic setup.)*
 
-![Step 6 – SQL Server Express installation progress/completed](images/s7.png)
+![Step 6 – SQL Server Express installation progress/completed](../Images/s7.png)
 
 ---
 
@@ -65,7 +65,7 @@ Open the **SQL Server Management Studio** documentation/download page and click:
 
 **“Download the SQL Server Management Studio SSMS 22 installer”**.
 
-![Step 7 – Download SSMS 22 installer](images/s9.png)
+![Step 7 – Download SSMS 22 installer](../Images/s9.png)
 
 ---
 
@@ -73,14 +73,14 @@ Open the **SQL Server Management Studio** documentation/download page and click:
 Run the downloaded SSMS installer.  
 When Windows shows **User Account Control**, click **Yes** to allow **Visual Studio Installer** to make changes.
 
-![Step 8 – User Account Control for Visual Studio Installer](images/s10.png)
+![Step 8 – User Account Control for Visual Studio Installer](../Images/s10.png)
 
 ---
 
 ### 9️⃣ Start Visual Studio Installer
 The **Visual Studio Installer** shows a welcome dialog. Click **Continue**.
 
-![Step 9 – Visual Studio Installer Continue](images/s11.png)
+![Step 9 – Visual Studio Installer Continue](../Images/s11.png)
 
 ---
 
@@ -94,7 +94,7 @@ On the **Workloads** tab, you will see options such as:
 
 Leave the defaults selected (or adjust as you prefer). These include SSMS core components.
 
-![Step 10 – SSMS workloads selection](images/s12.png)
+![Step 10 – SSMS workloads selection](../Images/s12.png)
 
 ---
 
@@ -109,7 +109,7 @@ On the right side, under **Installation details**, you can see:
 
 Keep the defaults. At the bottom, click **Install**.
 
-![Step 11 – Installation details and Install button](images/s13.png)
+![Step 11 – Installation details and Install button](../Images/s13.png)
 
 ---
 
@@ -117,7 +117,7 @@ Keep the defaults. At the bottom, click **Install**.
 Wait while SSMS is installed.  
 When you see **“Done installing – The installation has completed successfully”**, click **OK**.
 
-![Step 12 – SSMS Done installing dialog](images/s14.png)
+![Step 12 – SSMS Done installing dialog](../Images/s14.png)
 
 ---
 
@@ -126,7 +126,7 @@ Open the Start menu, search for **“SQL Server Management Studio”**, and laun
 
 On first start, a sign-in screen appears. Click **“Skip and add accounts later.”**
 
-![Step 13 – Skip sign-in screen](images/s15.png)
+![Step 13 – Skip sign-in screen](../Images/s15.png)
 
 ---
 
@@ -134,7 +134,7 @@ On first start, a sign-in screen appears. Click **“Skip and add accounts later
 SSMS may ask if you want to try the **new connection dialog experience**.  
 You can click **Yes** (or **No**; it doesn’t affect the server connection).
 
-![Step 14 – New connection dialog choice](images/s16.png)
+![Step 14 – New connection dialog choice](../Images/s16.png)
 
 ---
 
@@ -142,14 +142,14 @@ You can click **Yes** (or **No**; it doesn’t affect the server connection).
 Now you see the **Connect to Server** window.  
 The **Server name** box is currently empty. Leave **Authentication** as **Windows Authentication**.
 
-![Step 15 – Empty Server name in Connect to Server](images/s17.png)
+![Step 15 – Empty Server name in Connect to Server](../Images/s17.png)
 
 ---
 
 ### 1️⃣6️⃣ Open System Information
 To find your computer name, open the Start menu, type **“System Information”**, and open the **System Information** app.
 
-![Step 16 – Open System Information from Start menu](images/s18.png)
+![Step 16 – Open System Information from Start menu](../Images/s18.png)
 
 ---
 
@@ -157,7 +157,7 @@ To find your computer name, open the Start menu, type **“System Information”
 In **System Summary**, find the **System Name** value (for example, `WINDOWS11`).  
 This is your machine name.
 
-![Step 17 – System Name in System Information](images/s19.png)
+![Step 17 – System Name in System Information](../Images/s19.png)
 
 ---
 
@@ -176,7 +176,7 @@ WINDOWS11\SQLEXPRESS
 
 This is what you will enter into **Server name** in SSMS.
 
-![Step 18 – Example of instance name WINDOWS11\SQLEXPRESS](images/s20.png)
+![Step 18 – Example of instance name WINDOWS11\SQLEXPRESS](../Images/s20.png)
 
 ---
 
@@ -189,7 +189,7 @@ Return to the **Connect to Server** window in SSMS and fill in:
 
 Then click **Connect**.
 
-![Step 19 – Enter Server name WINDOWS11\SQLEXPRESS and Connect](images/step19.png)
+![Step 19 – Enter Server name WINDOWS11\SQLEXPRESS and Connect](../Images/step19.png)
 
 ---
 
@@ -203,7 +203,7 @@ You have successfully:
 - Installed **SQL Server Management Studio (SSMS)**  
 - Connected to your local SQL Server instance ✅
 
-![Step 20 – Connected SQL Server instance in SSMS (Object Explorer)](images/s20.png)
+![Step 20 – Connected SQL Server instance in SSMS (Object Explorer)](../Images/s20.png)
 
 ---
 
